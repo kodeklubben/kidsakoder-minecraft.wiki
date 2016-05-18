@@ -1,22 +1,27 @@
 ## What is Salt?
 
 ## Working with Salt
-
-###### Get the status of minions
+#### Getting the status of minions
+Check status of all minions. *NOTE: This is not a real ICMP ping, but a Salt test.*
 ```
-salt-run manage.status
-```
-
-###### Do a dry run to see what will be changed
-```
-salt <minion> state.apply test=True
+salt '*' test.ping
 ```
 
-###### Apply changes 
+Check status of a single minion.
 ```
-salt <minion> state.apply
+salt minion01 test.ping  
 ```
 
+#### Applying state changes to minions
+First do a dry run to see what state changes will be applied.
+```
+salt minion01 state.apply test=True
+```
+
+Actually apply the state changes to the minion.
+```
+salt minion01 state.apply
+```
 
 
 ## Salt Cloud
