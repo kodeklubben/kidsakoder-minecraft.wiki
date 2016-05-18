@@ -2,6 +2,11 @@
 
 ## Working with Salt
 
+###### Get the status of minions
+```
+salt-run manage.status
+```
+
 ###### Do a dry run to see what will be changed
 ```
 salt <minion> state.apply test=True
