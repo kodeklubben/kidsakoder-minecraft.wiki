@@ -1,6 +1,5 @@
-# Requirements
-## Tools
-### Python
+# Tools
+## Python
 This project uses **Python 2.7** and **pip** for installing packages.
 
 Install **Python 2.7.x** (pip should be included) from [here](https://www.python.org/downloads/) and make sure they are both in your path.
@@ -17,7 +16,7 @@ python --version
 pip --version
 ```
 
-### Vagrant
+## Vagrant
 Install Vagrant and Virtualbox from the links below:
 * [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 * [Vagrant](https://www.vagrantup.com/downloads.html)
@@ -27,7 +26,7 @@ You can verify that Vagrant is installed by running the following in your termin
 vagrant --version
 ```
 
-### Terraform
+## Terraform
 Follow the guide on how to [install Terraform](https://www.terraform.io/intro/getting-started/install.html), and make sure that Terraform has been added to your path.
 
 You can verify that Terraform is installed and added to your path by running the following in your terminal.
@@ -35,5 +34,5 @@ You can verify that Terraform is installed and added to your path by running the
 terraform --version
 ```
 
-### Cmder (Optional)
+## Cmder (Optional)
 If you are using Windows, the terminal [Cmder](http://cmder.net) is highly recommended as it supports color output, SSH, git and other helpful things out of the box.
