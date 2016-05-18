@@ -4,6 +4,8 @@
 * Check out the **[[project information]]**.
 * Install the **[[requirements]]** for this project.
 
+### How to develop
 
-### Deployment
+
+### How to deploy
 See **[[deployment]]**.
