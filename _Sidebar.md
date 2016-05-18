@@ -1,2 +1,2 @@
 # Table of Contents
-[[Salt]]
+* [[Salt]]
