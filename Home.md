@@ -1,4 +1,9 @@
-# Welcome to the kidsakoder-minecraft wiki!
+## Welcome to the kidsakoder-minecraft wiki!
 
-## Getting started
-* Install all [[requirements]] for this project
+### Get started
+* Check out the **[[project information]]**.
+* Install the **[[requirements]]** for this project.
+
+
+### Deployment
+See **[[deployment]]**.
