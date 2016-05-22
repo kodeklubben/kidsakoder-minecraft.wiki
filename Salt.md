@@ -26,11 +26,14 @@ salt minion01 state.apply
 
 ## Salt Cloud
 
-##### Salt Event Bus
-See Salt [docs](https://docs.saltstack.com/en/latest/topics/event/) for more information.
+### Salt Event System
+The Salt Event System is used to fire off events enabling third party applications or external processes to react to behavior within Salt.
+It is used in the project to apply Salt states when Salt Cloud finished provisioning a new minion.
 
-###### Debugging Salt events 
+See [Salt Event docs](https://docs.saltstack.com/en/latest/topics/event/) for more information.
+
+#### Listening to the Salt Event bus
+Print out the event bus for debugging.
 ```
-# Listen to Salt's event bus
 salt-run state.event pretty=True
 ```
