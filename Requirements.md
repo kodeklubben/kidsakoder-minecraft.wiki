@@ -7,12 +7,10 @@ Install **Python 2.7.x** (pip should be included) from [here](https://www.python
 You can follow [this guide](http://www.anthonydebarros.com/2011/10/15/setting-up-python-in-windows-7/) for how to add Python and pip to the path in Windows.
 
 You can verify and check which versions are installed by running the commands below in your terminal.
-
 ```
-# Check Python version
 python --version
-
-# Check pip version
+```
+```
 pip --version
 ```
 
@@ -36,3 +34,6 @@ terraform --version
 
 ## Cmder (Optional)
 If you are using Windows, the terminal [Cmder](http://cmder.net) is highly recommended as it supports color output, SSH, git and other helpful things out of the box.
+
+# Resources
+## Azure
