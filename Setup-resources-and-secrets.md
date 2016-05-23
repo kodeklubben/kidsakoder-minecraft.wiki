@@ -23,7 +23,7 @@ In order for Salt to create machines in Azure, two are certificates are needed:
 
 A `.cer` file, which is uploaded to Azure via the "Upload a Management Certificate" action of the "Management Certificates" tab within the "Settings" section of the old [Azure management portal](https://manage.windowsazure.com).
 
-A `.pem` file called `kidsakoder.pem` which should be placed in [saltstack/etc/](saltstack/etc/).
+A `.pem` file called `azure.pem` which should be placed in [saltstack/salt/cloud/files/](saltstack/salt/cloud/files/).
 The `.pem` file will be distributed to the Salt Master so it can create and destroy VMs.
 
 ##### How to generate certificates
@@ -31,12 +31,12 @@ The `.pem` file will be distributed to the Salt Master so it can create and dest
 
 Generate the .pem file.
 ```
-openssl req -x509 -nodes -days 1068 -newkey rsa:4096 -keyout kidsakoder.pem -out kidsakoder.pem
+openssl req -x509 -nodes -days 1068 -newkey rsa:4096 -keyout azure.pem -out azure.pem
 ```
 
 Generate .cer certificate from .pem file.
 ```
-openssl x509 -inform pem -in kidsakoder.pem -outform der -out kidsakoder.cer
+openssl x509 -inform pem -in azure.pem -outform der -out azure.cer
 ```
 
 
