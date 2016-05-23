@@ -38,6 +38,11 @@ salt minion01 pillar.items
 salt minion01 grains.items
 ```
 
+#### Creating password hashes for users
+See [Salt Shadow Module docs](https://docs.saltstack.com/en/latest/ref/modules/all/salt.modules.shadow.html#salt.modules.shadow.gen_password) for more information.
+
+<br />
+
 ## Salt Cloud
 
 ### Salt Event System
