@@ -1,4 +1,3 @@
-## Deployment
 ### Architecture
 | Service        | Name                      | Supported |
 |----------------|---------------------------|-----------|
