@@ -28,6 +28,15 @@ Actually apply the state changes to the minion.
 salt minion01 state.apply
 ```
 
+#### Getting pillar and grain information
+You can read out the pillar and grain data for minion by running the following.
+
+```
+salt minion01 pillar.items
+```
+```
+salt minion01 grains.items
+```
 
 ## Salt Cloud
 
