@@ -1,7 +1,9 @@
 ## What is Salt?
 
 ## How is Salt setup?
-See [here](https://docs.saltstack.com/en/latest/ref/states/top.html) for more information on the Salt Top file.
+
+### The Salt Top file
+See the [Salt Top file docs](https://docs.saltstack.com/en/latest/ref/states/top.html) for more information.
 
 ## Working with Salt
 #### Getting the status of minions
