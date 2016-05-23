@@ -2,7 +2,7 @@
 
 ## How is Salt setup?
 
-### The Salt Top file
+### The Top file
 See the [Salt Top file docs](https://docs.saltstack.com/en/latest/ref/states/top.html) for more information.
 
 ## Working with Salt
