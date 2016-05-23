@@ -1,5 +1,8 @@
 ## What is Salt?
 
+## How is Salt setup?
+See [here](https://docs.saltstack.com/en/latest/ref/states/top.html) for more information on the Salt Top file.
+
 ## Working with Salt
 #### Getting the status of minions
 Check status of all minions. *NOTE: This is not a real ICMP ping, but a Salt test.*
