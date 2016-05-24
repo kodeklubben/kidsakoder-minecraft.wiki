@@ -1,9 +1,17 @@
 ## What is Salt?
+[SaltStack platform or Salt](http://saltstack.com/community/) is a Python-based open source configuration management software and remote execution engine. 
+
+See the [Salt Docs](https://docs.saltstack.com/en/latest/) for more information.
+
+
+<br />
 
 ## How is Salt setup?
 
 ### The Top file
 See the [Salt Top file docs](https://docs.saltstack.com/en/latest/ref/states/top.html) for more information.
+
+<br />
 
 ## Working with Salt
 #### Getting the status of minions
