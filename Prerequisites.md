@@ -1,25 +1,18 @@
-# Azure
-> **WARNING:** If you're not using a free trial account, then you will be charged for using Azure resources.
+# Azure 
+In order to deploy this project, you need to have an active Azure account and subscription. 
 
-In order to deploy this project, you need to have an active Azure subscription.
-
-TODO: Add more details on free trial
+Luckily, Azure has a 30-day free trial which you can sign up for [here](https://azure.microsoft.com/en-us/pricing/free-trial/) if you want to try it out.
 
 ## Setup credentials and certificates
+> **WARNING:** The Azure publish settings file and certificates are sensitive files. Please make sure you store these safely, as they contain credentials to administer your Azure subscription and services. If either certificates are compromised, you'll need to revoke the management certificate in the [Azure management portal](https://manage.windowsazure.com).
 
 ### Step 1: Download the Azure publish settings file
-> **WARNING:** The Azure publish settings file contains credentials to administer your Azure subscription and services. Please make sure you store it safely.
-
 In order to use Terraform with Azure, Terraform needs a credential file called **publish settings** file from Azure which can be found [here](https://manage.windowsazure.com/publishsettings).
 
 Rename the file to `secret.publishsettings` and place it in the [/terraform/](../../blob/master/terraform/) directory.
 `
 
-
 ### Step 2: Create Azure certificates for Salt Cloud
-> **WARNING:** The Azure certificates contains credentials to administer your Azure subscription and services.
-Please make sure you store it safely.
-If either certificates are compromised, you'll need to revoke the management certificate in the [Azure management portal](https://manage.windowsazure.com).
 
 In order for Salt to create machines in Azure, two are certificates are needed:
 
@@ -62,7 +55,6 @@ Alternatively, you can find the URL directly in the [Azure Portal](https://porta
 
 
 ### Step 4: Create SSH keys for Azure
-> **WARNING:** The SSH keys
 
 TODO: Add info about SSH
 
