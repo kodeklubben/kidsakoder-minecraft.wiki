@@ -1,7 +1,8 @@
 # Microsoft Azure 
 In order to deploy this project, you need to have an active Azure account and subscription. 
 
-Luckily, Azure has a 30-day free trial which you can sign up for [here](https://azure.microsoft.com/en-us/pricing/free-trial/) if you want to try it out.
+You can get a 30-day free trial if you sign up [here](https://azure.microsoft.com/en-us/pricing/free-trial/).
+
 
 ## Setup credentials and certificates
 > **WARNING:** The Azure publish settings file and certificates are sensitive files. Please make sure you store these safely, as they contain credentials to administer your Azure subscription and services. If either certificates are compromised, you'll need to revoke the management certificate in the [Azure management portal](https://manage.windowsazure.com).
