@@ -33,5 +33,8 @@ You can verify that Terraform is installed and added to your path by running the
 terraform --version
 ```
 
+## Ansible
+TODO: Add Ansible info, only for Linux and Mac. Otherwise use Vagrant box for Linux environment.
+
 ## Cmder (Optional)
 If you are using Windows, the terminal [Cmder](http://cmder.net) is highly recommended as it supports color output, SSH, git and other helpful things out of the box.
