@@ -3,11 +3,11 @@ In order to work with this project, you'll need to install the following tools a
 ## Python
 This project uses **Python 2.7** and **pip** for installing packages.
 
-Install **Python 2.7.x** (pip should be included) from [here](https://www.python.org/downloads/) and make sure they are both in your path.
+Install **[Python 2.7.x](https://www.python.org/downloads/)** (pip should be included) from and make sure they are both in your path.
 
 > WINDOWS: You can follow [this guide](http://www.anthonydebarros.com/2011/10/15/setting-up-python-in-windows-7/) for how to add Python and pip to the path in Windows.
 
-You can verify and check which versions are installed by running the commands below in your terminal.
+You can verify the install and version by running the commands below in your terminal.
 ```
 python --version
 ```
