@@ -26,7 +26,7 @@ vagrant --version
 ```
 
 ## Terraform
-Follow the guide on how to [install Terraform](https://www.terraform.io/intro/getting-started/install.html), and make sure that Terraform has been added to your path.
+Install Terraform from [here](https://www.terraform.io/intro/getting-started/install.html) and make sure that Terraform has been added to your path.
 
 You can verify that Terraform is installed and added to your path by running the following in your terminal.
 ```
