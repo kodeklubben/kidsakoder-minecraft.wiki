@@ -66,8 +66,9 @@ This will rerun the Vagrant provisioning step if the machine is already up and r
 You can also apply the Salt states directly from within the Vagrant machine. See the [[Salt]] page for more information on working with Salt.
 
  
-```
+
 ### General commands
+```
 # List the status of the virtual machines in this environment
 vagrant status
 
