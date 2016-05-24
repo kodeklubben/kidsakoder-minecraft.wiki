@@ -66,18 +66,3 @@ Create a new ssh key type RSA, 4096 bits, with the filename kidsakoder, using th
 ```
 ssh-keygen -t rsa -b 4096 -f kidsakoder -C "your_email@example.com"
 ```
-
-
-
-<br />
-
-# DNSimple
-[DNSimple](https://dnsimple.com) is used to manage the domain and records for this project.
-
-Right now it is only to create a domain record for the master server.
-
-In order to create and edit DNS records, Terraform needs the **email** and an **API token** of a DNSimple account.
-The **API token** can be found on the [user page](https://dnsimple.com/user) on DNSimple.
-Use the [terraform.tfvars.example](../../blob/master/terraform/terraform.tfvars.example) as a template and fill in the email and API token in `terraform/terraform.tfvars`.  
-
-_Please note that **Single-domain tokens** do not work as of writing._
