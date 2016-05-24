@@ -50,6 +50,22 @@ _Please note that the `mc` server require that the `master` server is up in orde
 
 
 ### How to use Vagrant
+
+> NOTE: It is recommended that you try out any changes you make from a clean Vagrant machine. 
+
+#### Scenarios
+
+##### Applying changes to Vagrant machine after editing Salt files
+If you've made any changes in the Salt files such as states or pillars and want to apply these changes to your Vagrant machine you can do the following:
+
+```
+vagrant provision master
+```
+This will rerun the Vagrant provisioning step if the machine is already up and running. This will copy over the Salt master and minion configuration and try to apply the new Salt states.
+
+You can also apply the Salt states directly from within the Vagrant machine. See the [[Salt]] page for more information on working with Salt.
+
+ 
 ```
 ### General commands
 # List the status of the virtual machines in this environment
