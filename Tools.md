@@ -1,4 +1,5 @@
-# Tools
+In order to work with this project, you'll need to install the following tools and libraries.
+
 ## Python
 This project uses **Python 2.7** and **pip** for installing packages.
 
@@ -34,6 +35,3 @@ terraform --version
 
 ## Cmder (Optional)
 If you are using Windows, the terminal [Cmder](http://cmder.net) is highly recommended as it supports color output, SSH, git and other helpful things out of the box.
-
-# Resources
-## Azure
