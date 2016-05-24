@@ -1,9 +1,8 @@
-# How to develop
 There are two choices for how you can work on this project.
-* [Develop on just the Flask web app](#just-developing-on-the-flask-web-app).
-* [Develop on the whole project in a local virtual environment](#deploying-to-local-virtual-environment).
+* [Develop on just the Flask web app](#develop-on-the-flask-web-app).
+* [Develop on the whole project in a local virtual environment](#develop-on-the-whole-project-in-a-virtual-environment).
 
-## Just developing on the Flask web app?
+## Developing on the Flask web app
 ### Requirements
 First, make sure you have `Python` and `pip` installed.
 To install Flask and any other requirements, run the following:
@@ -26,13 +25,15 @@ Then start the server by running:
 python runserver.py
 ```
 
-## Deploying to local virtual environment?
+<br \>
+
+## Develop on the whole project in a virtual environment
 In order to develop on all parts of the project including the Flask app, Minecraft server setup, configuration management and deployment,
  
 See the [Vagrant Docs](https://www.vagrantup.com/docs/) for more documentation on Vagrant.
 
 ### Requirements
-Make sure you've gone through the **[[requirements]]** so you have Vagrant and VirtualBox installed.
+Make sure you've installed all the required **[[tools]]** so you have Vagrant and VirtualBox installed.
 
 ### Development environment
 The Vagrant environment is defined in [Vagrantfile](Vagrantfile).
