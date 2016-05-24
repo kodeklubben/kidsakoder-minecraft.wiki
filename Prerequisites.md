@@ -1,4 +1,4 @@
-# Azure 
+# Microsoft Azure 
 In order to deploy this project, you need to have an active Azure account and subscription. 
 
 Luckily, Azure has a 30-day free trial which you can sign up for [here](https://azure.microsoft.com/en-us/pricing/free-trial/) if you want to try it out.
