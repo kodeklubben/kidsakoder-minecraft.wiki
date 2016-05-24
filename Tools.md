@@ -1,6 +1,6 @@
 In order to work with this project, you'll need to install the following tools and libraries.
 
-## Python
+# Python
 This project uses **Python 2.7** and **pip** for installing packages.
 
 Install **Python 2.7.x** (pip should be included) from [here](https://www.python.org/downloads/) and make sure they are both in your path.
@@ -15,7 +15,7 @@ python --version
 pip --version
 ```
 
-## Vagrant
+# Vagrant
 Install Vagrant and Virtualbox from the links below:
 * [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 * [Vagrant](https://www.vagrantup.com/downloads.html)
