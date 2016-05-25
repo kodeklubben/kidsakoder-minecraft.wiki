@@ -47,7 +47,7 @@ _Please note that the `master` server needs to be up and running in order for th
 > NOTE: You must be in the project directory when you run Vagrant commands in order for Vagrant to recognize the development environment defined in the Vagrantfile.
 
 
-##### Step 1: Checking the status of the current environment
+#### Step 1: Checking the status of the current environment
 You can list the status the machines in the current environment by running the following.
 ```
 vagrant status
@@ -64,7 +64,7 @@ above with their current state. For more information about a specific
 VM, run `vagrant status NAME`.
 ```
 
-##### Step 2: Bringing up the environment
+#### Step 2: Bringing up the environment
 You can bring up the whole environment by running the following.
 ```
 vagrant up
@@ -88,7 +88,7 @@ After the machines are up, they should display a message informing what you can 
 ```
 
 
-##### Step 3: Getting into the machines
+#### Step 3: Getting into the machines
 You can SSH into the running machines in order to get access to the shell. 
 Connect to the `master` machine by running the following:
 
@@ -96,7 +96,7 @@ Connect to the `master` machine by running the following:
 vagrant ssh master
 ```
 
-##### Step 4: Taking down the environment
+#### Step 4: Taking down the environment
 When you are done working on the environment you can either destroy or suspend it.
 
 If you want to destroy the whole environment *(not reversible)* do the following:
@@ -110,49 +110,32 @@ vagrant suspend
 ```
 
 
-###Scenarios
-
-
-##### Creating a new environment
-
-
-##### Applying changes to Vagrant machine after editing Salt files
+### Scenarios
+#### Applying changes to machine after editing Salt files
 > NOTE: It is recommended that you test your changes before committing them in a new and clean Vagrant machine. You can do this by simply running `vagrant destroy` followed by `vagrant up`. This ensures that the changes are consistent.
 
 If you've made any changes in the Salt files such as states or pillars and want to apply these changes to your Vagrant machine you can do the following:
 
 ```
-vagrant provision master
+vagrant provision <machine-name>
 ```
 This will rerun the Vagrant provisioning step if the machine is already up and running. This will copy over the Salt master and minion configuration and try to apply the new Salt states.
 
 You can also apply the Salt states directly from within the Vagrant machine. See the [[Salt]] page for more information on working with Salt.
  
-
-### General commands
+#### Restarting a machine
+You can restart a machine by running the following:
 ```
-# List the status of the virtual machines in this environment
-vagrant status
+vagrant restart <machine-name>
+```
 
-# Create/start the virtual machines in the environment
-vagrant up
+#### Rebuild a machine from scratch
+If you run into an issue with a machine, or you just want to start from scratch you can rebuild individual machines by running the following:
 
-# Connect to virtual machine via SSH
-vagrant ssh <machine name>
+```
+# First destroy the machine
+vagrant destroy <machine-name>
 
-# Destroy the virtual machines in the environment
-vagrant destroy
-
-# Shutdown the virtual machines environment to save resources
-vagrant halt
-
-# Restart a virtual machine
-vagrant reload <machine name>
-
-### Scenario: Test changes in Minecraft server configuration
-# Create/start Master and Minecraft servers
-vagrant up master mc
-
-# If Minecraft server already create, run provisioning steps again
-vagrant provision mc
+# Then create it again
+vagrant up <machine-name>
 ```
