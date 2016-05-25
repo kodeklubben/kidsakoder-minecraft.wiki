@@ -9,10 +9,6 @@
 #### Terraform
 First make sure `Terraform` is installed:
 
-Terraform uses SSH to provision the initial virtual machines when deploying.
-As of right now, it only supports authentication with username and password.
-Use the [terraform.tfvars.example](terraform/terraform.tfvars.example) as a template and fill in the SSH settings in `terraform/terraform.tfvars`.  
-
 #### Azure
 
 ### How to deploy with Terraform
