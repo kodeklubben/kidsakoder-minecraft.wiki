@@ -43,16 +43,73 @@ _Please note that the `master` server needs to be up and running in order for th
 | mc      | Minecraft Server         | Minion (depends on Master) | 192.168.100.101 | Guest: 25565, Host: 25565         | 1024 MB   |
 
 
-### How to use Vagrant
-
-#### Scenarios
+### Getting started
 > NOTE: You must be in the project directory when you run Vagrant commands in order for Vagrant to recognize the development environment defined in the Vagrantfile.
 
-##### Checking the status of the current environment
+
+##### Step 1: Checking the status of the current environment
 You can list the status the machines in the current environment by running the following.
 ```
 vagrant status
 ```
+If you haven't created the machines already, you should see something like this: 
+```
+Current machine states:
+
+master                    not created (virtualbox)
+mc                        not created (virtualbox)
+
+This environment represents multiple VMs. The VMs are all listed
+above with their current state. For more information about a specific
+VM, run `vagrant status NAME`.
+```
+
+##### Step 2: Bringing up the environment
+You can bring up the whole environment by running the following.
+```
+vagrant up
+```
+
+This will create and start the two machines, `master` and `mc` and set them up.
+Here's roughly what Vagrant does in the background:
+* Checks if there's a copy of the virtual machine on disk
+* Creates the virtual machine in VirtualBox 
+* Starts up the virtual machine, sets up port forwarding and mounts project directories
+* Installs Salt which configures the virtual machine
+
+After the machines are up, they should display a message informing what you can do.
+```
+==> master: The Salt master and web server is up and running.
+==> master: Use http://localhost:8080 for port 80.
+==> master: Use http://localhost:5000 for port 5000.
+...
+==> mc: The Minecraft Forge server is up and running.
+==> mc: Connect to localhost:25565 to play.
+```
+
+
+##### Step 3: Getting into the machines
+You can access running machines via SSH in order to get access to the machines shell, in this case the `master` machine by running the following:
+```
+vagrant ssh master
+```
+
+##### Step 4: Taking down the environment
+When you are done working on the environment, and would like to suspend it to save computer resources.
+
+
+```
+vagrant destroy
+```
+
+
+```
+vagrant suspend 
+```
+
+
+###Scenarios
+
 
 ##### Creating a new environment
 
