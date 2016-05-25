@@ -1,8 +1,7 @@
 ### Get started
 * Check out the **[[project information]]**.
 * Install the **[[tools]]** for this project.
-* Make sure you have all the **[[prerequisites]]**.
-* **[[Setup resources and secrets]]** so you can develop or deploy.
+* Make sure you have setup all the **[[prerequisites]]**.
 
 ### How to develop
 See **[[development]]**.
