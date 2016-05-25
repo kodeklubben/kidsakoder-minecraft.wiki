@@ -37,10 +37,10 @@ The virtual machines are configured and installed using Salt based on the Salt S
 
 _Please note that the `master` server needs to be up and running in order for the `mc` server to get its configuration._
 
-| VM Name | Role                     | Configuration Mgmt.        | IP              | Port-Forwarding                   | VM Memory |
+| VM Name | Role                     | Config. Mgmt.        | IP              | Port-Forwarding                   | VM Memory |
 |---------|--------------------------|----------------------------|-----------------|-----------------------------------|-----------|
 | master  | Salt Master & Web Server | Master                     | 192.168.100.100 | Guest: 80, 5000, Host: 8080, 5000 | 1024 MB   |
-| mc      | Minecraft Server         | Minion (depends on Master) | 192.168.100.101 | Guest: 25565, Host: 25565         | 1024 MB   |
+| mc      | Minecraft Server         | Minion *(depends on Master)* | 192.168.100.101 | Guest: 25565, Host: 25565         | 1024 MB   |
 
 
 ### Getting started
@@ -89,20 +89,22 @@ After the machines are up, they should display a message informing what you can 
 
 
 ##### Step 3: Getting into the machines
-You can access running machines via SSH in order to get access to the machines shell, in this case the `master` machine by running the following:
+You can SSH into the running machines in order to get access to the shell. 
+Connect to the `master` machine by running the following:
+
 ```
 vagrant ssh master
 ```
 
 ##### Step 4: Taking down the environment
-When you are done working on the environment, and would like to suspend it to save computer resources.
+When you are done working on the environment you can either destroy or suspend it.
 
-
+If you want to destroy the whole environment *(not reversible)* do the following:
 ```
 vagrant destroy
 ```
 
-
+If you want to continue working, but want to suspend it to save computer resources do the following:
 ```
 vagrant suspend 
 ```
