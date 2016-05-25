@@ -3,7 +3,6 @@
 |----------------|---------------------------|-----------|
 | Cloud platform | [Microsoft Azure](https://azure.microsoft.com/en-us/)           | Yes       |
 | Cloud platform | [Amazon Web Services (AWS)](https://aws.amazon.com/) | Not yet   |
-| DNS provider   | [DNSimple](https://dnsimple.com/)                  | Yes       |
 
 
 ### Requirements
