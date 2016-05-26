@@ -52,7 +52,7 @@ The form generally looks like ```http://nameofstorageservice.blob.core.windows.n
 Alternatively, you can find the URL directly in the [Azure Portal](https://portal.azure.com/), by clicking on the `storage service`, and then on the `Blob service` if you've already created it.
 
 
-### Step 4: Create SSH keys
+### Step 4: Setup SSH keys
 In order to securely access the virtual machines we create in Azure, we'll use SSH keys for authentication.
 Salt will distribute the public key to all the virtual machines we create so they can easily be accessed.
 
@@ -83,18 +83,25 @@ Place the private key, `kidsakoder`, in the `.ssh` directory in your home direct
 #### Setting up your SSH configuration
 In order for SSH to know which key to use, it is recommended that you add it to your SSH configuration.
 
+##### Linux/OS X
 Add an entry to a file called `config` in the `.ssh` directory with following.
+```
+Host kidsakoder-master.cloudapp.net
+  User kidsakoder
+  IdentityFile ~/.ssh/kidsakoder
+```
 
-###### Windows
+##### Windows
+Add an entry to a file called `config` in the `.ssh` directory with following.
 ```
 Host kidsakoder-master.cloudapp.net
   User kidsakoder
   IdentityFile C:\Users\YourUsernameHere\.ssh\kidsakoder
 ```
 
-###### Linux/OS X
+If you are using **Cmder**, you should add the following lines to the `user-startup.cmd` file which should be located in the `config/` directory in your Cmder install directory.
+
 ```
-Host kidsakoder-master.cloudapp.net
-  User kidsakoder
-  IdentityFile ~/.ssh/kidsakoder
+@ "%GIT_INSTALL_ROOT%/cmd/start-ssh-agent.cmd"
+@ ssh-add %USERPROFILE%\.ssh\kidsakoder
 ```
