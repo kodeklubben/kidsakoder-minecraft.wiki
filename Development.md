@@ -164,7 +164,7 @@ For simple unit testing we use Pytest. To run the test suite, simply run the fol
 ```
 py.test
 ```
-The unit tests are located in the tests folder of the project. Pytest automatically detects any file starting with `test_`. Any method in these files starting with `test_` will be detected.
+The unit tests are located in the **[tests/](../blob/master/tests/)** folder of the project. Pytest automatically detects any file starting with `test_`. Any method in these files starting with `test_` will be detected.
 
 For more info about unit testing using Pytest in Flask visit the [Pytest docs](https://pytest.org/latest/contents.html) and [Flask-Testing](http://flask.pocoo.org/docs/0.10/testing).
 
