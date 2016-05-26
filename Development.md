@@ -136,6 +136,17 @@ See the [Vagrantfile](../../blobs/master/Vagrantfile) for how and which other di
 If you are running into issues with how the machines are configured with Salt, then enable the Salt debugging option in the [Vagrantfile](../../blobs/master/Vagrantfile).
 
 
+### Testing
+For simple unit testing we use Pytest. To run the test suite, simply run the following while in the virtual machine:
+```
+py.test
+```
+The unit tests are located in the tests folder of the project. Pytest automatically detects any file starting with `test_`. Any method in these files starting with `test_` will be detected.
+
+For more info about unit testing using Pytest in Flask visit the [Pytest docs](https://pytest.org/latest/contents.html) and [Flask-Testing](http://flask.pocoo.org/docs/0.10/testing).
+
+We also use [Travis CI](https://travis-ci.com/) to automate the test process. Any time you push changes to GitHub, the test suite is executed automatically, decreasing the likelihood of a broken build.
+
 ### Other things
 
 ```
