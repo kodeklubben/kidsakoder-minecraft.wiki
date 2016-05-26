@@ -22,11 +22,9 @@ The aim is to define an environment that looks like the production environment (
 In order to deploy and orchestrate the cloud infrastructure (storage, network, security, instances and  etc.), a tool called [Terraform](https://terraform.io) is used.
 Terraform is a multi-platform tool which supports writing infrastructure as code for multiple different cloud providers such as Azure, AWS.
 See the [Terraform docs](https://www.terraform.io/docs/index.html) for more information on how it works.
-## Stack
 
 
 # Get started
-* Check out the **[[project information]]**.
 * Install the **[[tools]]** for this project.
 * Make sure you have setup all the **[[prerequisites]]**.
 
