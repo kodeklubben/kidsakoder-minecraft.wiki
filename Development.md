@@ -131,11 +131,18 @@ Vagrant can mount directories on your host machine to the Vagrant machine. This 
 
 See the [Vagrantfile](../../blobs/master/Vagrantfile) for how and which other directories are synced.
 
+
+### Debugging Salt in Vagrant
+If you are running into issues with how the machines are configured with Salt, then enable the Salt debugging option in the [Vagrantfile](../../blobs/master/Vagrantfile).
+
+
 ### Other things
 
 ```
 pip install -r requirements.txt
 ```
+
+
 
 ### Running Flask locally
 To run Flask locally on `http://localhost:5000`, you need to do the following:
