@@ -1,11 +1,11 @@
 ## Developing in Vagrant virtual environment
-In order to develop on all parts of the project including the Flask app, Minecraft server setup, configuration management and deployment, we use virtual machines with Vagrant. See the [[Project-information#development-environment]] [Vagrant Docs](https://www.vagrantup.com/docs/) for more documentation on Vagrant.
+In order to develop on all parts of the project including the Flask app, Minecraft server setup, configuration management and deployment, we use virtual machines with Vagrant. See the [Vagrant Docs](https://www.vagrantup.com/docs/) for more documentation on Vagrant.
 
 ### Requirements
 Make sure you've installed all the required **[[tools]]** so you have Vagrant and VirtualBox installed.
 
 ### Development environment
-The Vagrant environment is defined in [Vagrantfile](Vagrantfile).
+The Vagrant environment is defined in [Vagrantfile](../../blobs/master/Vagrantfile).
 It defines 2 different virtual machines which are listed below.
 The aim is to replicate the different virtual machines that are deployed in production.
 The virtual machines are configured and installed using Salt based on the Salt States and Pillars in [saltstack/](saltstack/) (see [Configuration management](#Configuration-management) for more details).
