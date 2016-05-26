@@ -120,7 +120,7 @@ vagrant up <machine-name>
 Development on the Flask web app should be done on the `master` Vagrant machine.
 
 ### Where are my files?
-> **NOTE:** Editing synced files in the Vagrant machine will affect files in your project directory.
+> **WARNING:** Editing synced files in the Vagrant machine will affect files in your project directory.
 
 Vagrant can mount directories on your host machine to the Vagrant machine. This means that the files on your machine are synced directly to the Vagrant machine. For the `master` machine, you can find the project files in the following directories:
 
