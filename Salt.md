@@ -12,7 +12,7 @@ See the [Salt Top file docs](https://docs.saltstack.com/en/latest/ref/states/top
 
 
 ### Salt Grains
-[saltstack/pillar/top.sls](../../blob/master/saltstack/pillar/top.sls) and [saltstack/salt/top.sls](../../blobs/master/saltstack/pillar/top.sls)
+**[saltstack/pillar/top.sls](../../blob/master/saltstack/pillar/top.sls)** and **[saltstack/salt/top.sls](../../blobs/master/saltstack/pillar/top.sls)**
 
 ###### Grain file for Minecraft minion
 ```
