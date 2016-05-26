@@ -4,15 +4,12 @@
 See the [Salt Docs](https://docs.saltstack.com/en/latest/) for more information.
 
 
-<br />
-
 ## How is Salt setup?
 We are using Salt version **2015.8.10**.
 
 ### The Top file
 See the [Salt Top file docs](https://docs.saltstack.com/en/latest/ref/states/top.html) for more information.
 
-<br />
 
 ### Salt Grains
 [saltstack/pillar/top.sls](../../blob/master/saltstack/pillar/top.sls) and [saltstack/salt/top.sls](../../blobs/master/saltstack/pillar/top.sls)
@@ -71,7 +68,6 @@ salt minion01 grains.items
 #### Creating password hashes for users
 See [Salt Shadow Module docs](https://docs.saltstack.com/en/latest/ref/modules/all/salt.modules.shadow.html#salt.modules.shadow.gen_password) for more information.
 
-<br />
 
 ## Salt Cloud
 
