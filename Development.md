@@ -5,7 +5,7 @@ In order to develop on all parts of the project including the Flask app, Minecra
 Make sure you've installed all the required **[[tools]]** so you have Vagrant and VirtualBox installed.
 
 ### Development environment
-The Vagrant environment is defined in [Vagrantfile](../../blobs/master/Vagrantfile).
+The Vagrant environment is defined in [Vagrantfile](../../blob/master/Vagrantfile).
 It defines 2 different virtual machines which are listed below.
 The aim is to replicate the different virtual machines that are deployed in production.
 The virtual machines are configured and installed using Salt based on the Salt States and Pillars in [saltstack/](saltstack/) (see [Configuration management](#Configuration-management) for more details).
@@ -129,11 +129,11 @@ Vagrant can mount directories on your host machine to the Vagrant machine. This 
 /opt/kidsakoder-minecraft
 ```
 
-See the [Vagrantfile](../../blobs/master/Vagrantfile) for how and which other directories are synced.
+See the [Vagrantfile](../../blob/master/Vagrantfile) for how and which other directories are synced.
 
 
 ### Debugging Salt in Vagrant
-If you are running into issues with how the machines are configured with Salt, then enable the Salt debugging option in the [Vagrantfile](../../blobs/master/Vagrantfile).
+If you are running into issues with how the machines are configured with Salt, then enable the Salt debugging option in the [Vagrantfile](../../blob/master/Vagrantfile).
 
 
 ### Testing
