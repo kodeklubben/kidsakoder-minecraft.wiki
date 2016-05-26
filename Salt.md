@@ -7,13 +7,33 @@ See the [Salt Docs](https://docs.saltstack.com/en/latest/) for more information.
 <br />
 
 ## How is Salt setup?
-
-Version 2015.8.10
+We are using Salt version **2015.8.10**.
 
 ### The Top file
 See the [Salt Top file docs](https://docs.saltstack.com/en/latest/ref/states/top.html) for more information.
 
 <br />
+
+### Salt Grains
+[saltstack/pillar/top.sls](../../blob/master/saltstack/pillar/top.sls) and [saltstack/salt/top.sls](../../blobs/master/saltstack/pillar/top.sls)
+
+###### Grain file for Minecraft minion
+```
+# The role of this machine.
+role: minecraft
+
+# Minecraft Forge server version. See /pillar/minecraft/forge/
+forge_version: 189
+
+# ComputerCraft mod version. See /pillar/minecraft/mods/computercraft/
+computercraft_version: 179
+
+# Determines how much memory Minecraft uses. See /pillar/minecraft/sizes/
+size: verysmall
+
+# OPTIONAL: Point to a Minecraft world zip in /srv/minecraft/worlds/
+minecraft_world: nameofminecraftworld.zip
+```
 
 ## Working with Salt
 #### Getting the status of minions
