@@ -1,4 +1,4 @@
-### Architecture
+## Architecture
 | Service        | Name                      | Supported |
 |----------------|---------------------------|-----------|
 | Cloud platform | [Microsoft Azure](https://azure.microsoft.com/en-us/)           | Yes       |
@@ -7,9 +7,7 @@
 
 ### Requirements
 #### Terraform
-First make sure `Terraform` is installed:
-
-#### Azure
+First make sure Terraform is installed
 
 ### How to deploy with Terraform
 Make sure you are in the [terraform](terraform/) directory when you are using Terraform to deploy.
