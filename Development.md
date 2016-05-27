@@ -5,10 +5,10 @@ In order to develop on all parts of the project including the Flask app, Minecra
 Make sure you've installed all the required **[[tools]]** so you have Vagrant and VirtualBox installed.
 
 ### Development environment
-The Vagrant environment is defined in [Vagrantfile](../blob/master/Vagrantfile).
+The Vagrant environment is defined in **[Vagrantfile](../blob/master/Vagrantfile)**.
 It defines 2 different virtual machines which are listed below.
 The aim is to replicate the different virtual machines that are deployed in production.
-The virtual machines are configured and installed using Salt based on the Salt States and Pillars in [saltstack/](saltstack/) (see [Configuration management](#Configuration-management) for more details).
+The virtual machines are configured and installed using Salt based on the Salt States and Pillars in **[/saltstack/](../blob/master/saltstack/)** (see [Configuration management](#Configuration-management) for more details).
 
 _Please note that the `master` server needs to be up and running in order for the `mc` server to get its configuration._
 
@@ -19,7 +19,7 @@ _Please note that the `master` server needs to be up and running in order for th
 
 
 ### Getting started
-> NOTE: You must be in the project directory when you run Vagrant commands in order for Vagrant to recognize the development environment defined in the Vagrantfile.
+> NOTE: You must be in the project directory when you run Vagrant commands in order for Vagrant to recognize the development environment defined in the **[Vagrantfile](../blob/master/Vagrantfile/)**.
 
 
 #### Step 1: Checking the status of the current environment
@@ -27,7 +27,9 @@ You can list the status the machines in the current environment by running the f
 ```
 vagrant status
 ```
+
 If you haven't created the machines already, you should see something like this: 
+
 ```
 Current machine states:
 
@@ -71,7 +73,9 @@ Connect to the `master` machine by running the following:
 vagrant ssh master
 ```
 
-#### Step 4: Taking down the environment
+#### Step 4: Creating the secrets 
+
+#### Step 5: Taking down the environment
 When you are done working on the environment you can either destroy or suspend it.
 
 If you want to destroy the whole environment *(not reversible)* do the following:
@@ -87,7 +91,7 @@ vagrant suspend
 
 ### Scenarios
 #### Applying changes to machine after editing Salt files
-> NOTE: It is recommended that you test your changes before committing them in a new and clean Vagrant machine. You can do this by simply running `vagrant destroy` followed by `vagrant up`. This ensures that the changes are consistent.
+> **Note:** It is recommended that you test your changes before committing them in a new and clean Vagrant machine. You can do this by simply running `vagrant destroy` followed by `vagrant up`. This ensures that the changes are consistent.
 
 If you've made any changes in the Salt files such as states or pillars and want to apply these changes to your Vagrant machine you can do the following:
 
@@ -129,11 +133,11 @@ Vagrant can mount directories on your host machine to the Vagrant machine. This 
 /opt/kidsakoder-minecraft
 ```
 
-See the [Vagrantfile](../blob/master/Vagrantfile) for how and which other directories are synced.
+See the **[Vagrantfile](../blob/master/Vagrantfile)** for how and which other directories are synced.
 
 
 ### Debugging Salt in Vagrant
-If you are running into issues with how the machines are configured with Salt, then enable the Salt debugging option in the [Vagrantfile](../blob/master/Vagrantfile).
+If you are running into issues with how the machines are configured with Salt, then enable the Salt debugging option in the **[Vagrantfile](../blob/master/Vagrantfile)**.
 
 
 
