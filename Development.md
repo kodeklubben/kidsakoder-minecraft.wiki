@@ -8,7 +8,7 @@ Make sure you've installed all the required **[[tools]]** so you have Vagrant an
 The Vagrant environment is defined in **[Vagrantfile](../blob/master/Vagrantfile)**.
 It defines 2 different virtual machines which are listed below.
 The aim is to replicate the different virtual machines that are deployed in production.
-The virtual machines are configured and installed using Salt based on the Salt States and Pillars in **[/saltstack/](../blob/master/saltstack/)** (see [Configuration management](#Configuration-management) for more details).
+The virtual machines are configured and installed using Salt based on the Salt States and Pillars in **[/saltstack/](../blob/master/saltstack/)** (see [[Salt]] for more details).
 
 _Please note that the `master` server needs to be up and running in order for the `mc` server to get its configuration._
 
