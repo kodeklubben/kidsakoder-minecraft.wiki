@@ -74,18 +74,19 @@ vagrant ssh master
 ```
 
 #### Step 4: Creating the initial secrets 
+
+###### Go to project directory in the 
 ```
-# Go to project directory in the 
 cd /opt/kidsakoder-minecraft/
 ```
 
+###### Run setup_app.py to create secrets for the first time
 ```
-# Run setup_app.py to create secrets for the first time
 python setup_app.py
 ```
 
+###### Restart the Apache webserver
 ```
-# Restart the Apache webserver
 sudo service apache2 restart
 ```
 
