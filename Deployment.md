@@ -7,6 +7,8 @@
 ### How to deploy infrastructure with Terraform
 Make sure you are in the **[/terraform/](../blob/master/terraform/)** directory when you are using Terraform to deploy.
 
+> **Note:** Terraform saves the state of the infrastructure in a `terraform.tfstate` file. This file is stored locally in the same directory where you run Terraform. Terraform only knows what is in this state file, so don't lose it. For future improvement, Terraform supports saving remote state in [remote state](https://www.terraform.io/docs/commands/remote-config.html)
+
 #### Getting the Terraform modules
 If this is a clean checkout of this project, we'll need to tell Terraform which modules are available. This can be done by running the following:
 
