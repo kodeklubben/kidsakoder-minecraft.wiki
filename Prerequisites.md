@@ -9,10 +9,17 @@ You can get a 30-day free trial if you sign up [here](https://azure.microsoft.co
 ### Step 1: Download the Azure publish settings file
 In order to use Terraform with Azure, Terraform needs a credential file called **publish settings** file from Azure which can be found [here](https://manage.windowsazure.com/publishsettings).
 
-Rename the file to `secret.publishsettings` and place it in the **[/terraform/](../../blob/master/terraform/)** directory.
+Rename the file to `secret.publishsettings` and place it in the **[/terraform/](../blob/master/terraform/)** directory.
+
+### Step 2: Choose a prefix for your Azure environment
+Azure requires unique names for their services so we'll do this by adding a prefix to the infrastructure we'll create with Terraform.
+
+We define the prefix in the main variables file in Terraform, **[/terraform/variables.tf](../blob/master/terraform/variables.tf)**. This string will be added as a prefix to the storage service and the master server. 
+
+> **Note:** The default value is `kidsakoder`, if you're deploying as someone else, then you'll need to change it.
 
 
-### Step 2: Create Azure certificates for Salt Cloud
+### Step 3: Create Azure certificates for Salt Cloud
 
 In order for Salt to create machines in Azure, two are certificates are needed:
 
@@ -35,7 +42,7 @@ openssl x509 -inform pem -in azure.pem -outform der -out azure.cer
 ```
 
 
-### Step 3: Add Azure information to Salt Cloud pillar
+### Step 4: Add Azure information to Salt Cloud pillar
 In order for Salt to create machines in Azure, we need to specify which Azure subscription and infrastructure we will be using.
 
 Open **[/saltstack/pillar/cloud.sls](../../blob/master/saltstack/pillar/cloud.sls)** and fill out the following items:
@@ -47,12 +54,32 @@ You can find the **Subscription ID** in the [Subscriptions page in the Azure Por
 * **`media_link`**
 
 The **Media Link** is the URL of the storage container in Azure that will store the VMs. 
-The form generally looks like ```http://nameofstorageservice.blob.core.windows.net/vhds```, and you can find the name of the storage service in **[/terraform/site/variables.tf](../../blob/master/terraform/site/variables.tf)**. 
+
+The form generally looks like:
+```
+http://nameofstorageservice.blob.core.windows.net/vhds
+```
+
+You can find the name of the storage service by running `Terraform plan` in the **[/terraform/](../blob/master/terraform/)**.
+
+The output should look something like this:
+```
+...
++ module.site.azure_storage_service.default
+    account_type:  "" => "Standard_GRS"
+    label:         "" => "Made by Terraform."
+    location:      "" => "North Europe"
+    name:          "" => "kidsakoderstorage"
+    primary_key:   "" => "<computed>"
+    secondary_key: "" => "<computed>"
+    url:           "" => "<computed>"
+...
+```
 
 Alternatively, you can find the URL directly in the [Azure Portal](https://portal.azure.com/), by clicking on the `storage service`, and then on the `Blob service` if you've already created it.
 
 
-### Step 4: Setup SSH keys
+### Step 5: Setup SSH keys
 In order to securely access the virtual machines we create in Azure, we'll use SSH keys for authentication.
 Salt will distribute the public key to all the virtual machines we create so they can easily be accessed.
 
