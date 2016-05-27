@@ -1,29 +1,39 @@
-## Architecture
+## Infrastructure
 | Service        | Name                      | Supported |
 |----------------|---------------------------|-----------|
 | Cloud platform | [Microsoft Azure](https://azure.microsoft.com/en-us/)           | Yes       |
 | Cloud platform | [Amazon Web Services (AWS)](https://aws.amazon.com/) | Not yet   |
 
+### How to deploy infrastructure with Terraform
+Make sure you are in the **[/terraform/](../blob/master/terraform/)** directory when you are using Terraform to deploy.
 
-### Requirements
-#### Terraform
-First make sure Terraform is installed
+#### Getting the Terraform modules
+If this is a clean checkout of this project, we'll need to tell Terraform which modules are available. This can be done by running the following:
 
-### How to deploy with Terraform
-Make sure you are in the [terraform](terraform/) directory when you are using Terraform to deploy.
-
-#### Initial deployment
 ```
-# Get the Terraform modules used in this directory
-# NOTE: Only needed when running for the first time or changes have been made to the modules
 terraform get
+```
 
-# Generate an execution plan of what Terraform plans to deploy
+#### Planning a Terraform run
+Before applying any changes or creating resources, it is smart to plan ahead to see what Terraform will do by running the command below.
+
+This will display a plan of what Terraform will do.
+
+```
 terraform plan
+```
 
-# Build the infrastructure
+
+#### Applying a Terraform plan to create the infrastructure
+In order to apply the plan, we just need to run the following:
+
+```
 terraform apply
 ```
+
+
+#### **TODO:** Add steps with Ansible
+
 
 #### Changing the infrastructure
 ```
