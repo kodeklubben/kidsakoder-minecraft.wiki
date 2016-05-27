@@ -147,7 +147,7 @@ For more info about unit testing using Pytest in Flask visit the [Pytest docs](h
 
 We also use [Travis CI](https://travis-ci.com/) to automate the test process. Any time you push changes to GitHub, the test suite is executed automatically, decreasing the likelihood of a broken build.
 
-Settings for Travis are located in the [travis.yml file](../blob/master/.travis.yml).
+Settings for Travis are located in the [travis.yml](../blob/master/.travis.yml) file.
 
 ### Other things
 
