@@ -95,8 +95,9 @@ sudo service apache2 restart
 ```
 
 
-### Scenarios
-#### Applying changes to machine after editing Salt files
+#### Working with Vagrant
+##### Scenarios
+###### Applying changes to machine after editing Salt files
 > **Note:** It is recommended that you test your changes before committing them in a new and clean Vagrant machine. You can do this by simply running `vagrant destroy` followed by `vagrant up`. This ensures that the changes are consistent.
 
 If you've made any changes in the Salt files such as states or pillars and want to apply these changes to your Vagrant machine you can do the following:
@@ -107,14 +108,16 @@ vagrant provision <machine-name>
 This will rerun the Vagrant provisioning step if the machine is already up and running. This will copy over the Salt master and minion configuration and try to apply the new Salt states.
 
 You can also apply the Salt states directly from within the Vagrant machine. See the [[Salt]] page for more information on working with Salt.
+
  
-#### Restarting a machine
+###### Restarting a machine
 You can restart a machine by running the following:
 ```
 vagrant restart <machine-name>
 ```
 
-#### Taking down the environment
+
+###### Taking down the environment
 When you are done working on the environment you can either destroy or suspend it.
 
 If you want to destroy the whole environment *(not reversible)* do the following:
@@ -128,7 +131,7 @@ vagrant suspend
 ```
 
 
-#### Rebuild a machine from scratch
+###### Rebuild a machine from scratch
 If you run into an issue with a machine, or you just want to start from scratch you can rebuild individual machines by running the following:
 
 ```
