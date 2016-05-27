@@ -53,6 +53,9 @@ Here's roughly what Vagrant does in the background:
 * Installs Salt which configures the virtual machine
 
 After the machines are up, they should display a message informing what you can do.
+
+> **Note:** If this is the first time you're starting this project/environment
+
 ```
 ==> master: The Salt master and web server is up and running.
 ==> master: Use http://localhost:8080 for port 80.
@@ -61,6 +64,7 @@ After the machines are up, they should display a message informing what you can 
 ==> mc: The Minecraft Forge server is up and running.
 ==> mc: Connect to localhost:25565 to play.
 ```
+
 
 
 #### Step 3: Getting into the machines
