@@ -19,7 +19,7 @@ _Please note that the `master` server needs to be up and running in order for th
 
 
 ### Getting started
-> NOTE: You must be in the project directory when you run Vagrant commands in order for Vagrant to recognize the development environment defined in the **[Vagrantfile](../blob/master/Vagrantfile/)**.
+> **Note:** You must be in the project directory when you run Vagrant commands in order for Vagrant to recognize the development environment defined in the **[Vagrantfile](../blob/master/Vagrantfile/)**.
 
 
 #### Step 1: Checking the status of the current environment
