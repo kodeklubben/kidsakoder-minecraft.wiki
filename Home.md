@@ -11,10 +11,10 @@
 
 # Get started
 * Install the **[[tools]]** for this project.
-* Make sure you have setup all the **[[prerequisites]]**.
 
 # How to develop
-See **[[development]]**.
+* See **[[development]]** for how to bring up the development environment.
 
 # How to deploy
-See **[[deployment]]**.
+* Make sure you have setup all the **[[prerequisites]]**.
+* Then see **[[deployment]]**.
