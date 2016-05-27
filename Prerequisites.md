@@ -113,9 +113,10 @@ In order for SSH to know which key to use, it is recommended that you add it to 
 ##### Linux/OS X
 Add an entry to a file called `config` in the `.ssh` directory with following.
 
-> **Note:** The host name uses the prefix defined in step 2. Example: `<prefix_name>-master.cloudapp.net`
+
 
 ```
+# The host uses the prefix defined in step 2 in the form of <prefix_name>-master.cloudapp.net
 Host kidsakoder-master.cloudapp.net
   User kidsakoder
   IdentityFile ~/.ssh/kidsakoder
@@ -125,9 +126,8 @@ Host kidsakoder-master.cloudapp.net
 ##### Windows
 Add an entry to a file called `config` in the `.ssh` directory with following.
 
-> **Note:** The host name uses the prefix defined in step 2. Example: `<prefix_name>-master.cloudapp.net`
-
 ```
+# The host uses the prefix defined in step 2 in the form of <prefix_name>-master.cloudapp.net
 Host kidsakoder-master.cloudapp.net
   User kidsakoder
   IdentityFile C:\Users\YourUsernameHere\.ssh\kidsakoder
