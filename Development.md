@@ -156,17 +156,11 @@ If you are running into issues with how the machines are configured with Salt, t
 
 
 
-### Running Flask locally
+### Running Flask manually
 To run Flask locally on `http://localhost:5000`, you need to do the following:
 
-Setup the app by running the following command in the project folder:
 ```
-python setup_app.py
-```
-This will generate a secret key, create a secret config file and initialize the database.
-
-Then start the server by running:
-```
+cd /opt/kidsakoder-minecraft/
 python runserver.py
 ```
 
