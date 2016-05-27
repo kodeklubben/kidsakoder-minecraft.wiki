@@ -41,6 +41,7 @@ above with their current state. For more information about a specific
 VM, run `vagrant status NAME`.
 ```
 
+
 #### Step 2: Bringing up the environment
 You can bring up the whole environment by running the following.
 ```
@@ -73,35 +74,26 @@ Connect to the `master` machine by running the following:
 vagrant ssh master
 ```
 
-#### Step 4: Creating the initial secrets 
 
-###### Go to project directory in the 
+#### Step 4: Creating the initial secrets (only necessary the first time)
+Go to project directory in the in machine.
 ```
 cd /opt/kidsakoder-minecraft/
 ```
 
-###### Run setup_app.py to create secrets for the first time
+Run setup_app.py to create secrets for the first time.
 ```
 python setup_app.py
 ```
 
-###### Restart the Apache webserver
+Restart the Apache webserver.
 ```
 sudo service apache2 restart
 ```
 
-#### Step 5: Taking down the environment
-When you are done working on the environment you can either destroy or suspend it.
+#### Step 5: Web server is up
+If the secrets are correctly setup in step 4, then the web server should be up and running on [http://localhost:8080](http://localhost:8080).
 
-If you want to destroy the whole environment *(not reversible)* do the following:
-```
-vagrant destroy
-```
-
-If you want to continue working, but want to suspend it to save computer resources do the following:
-```
-vagrant suspend 
-```
 
 
 ### Scenarios
@@ -122,6 +114,20 @@ You can restart a machine by running the following:
 ```
 vagrant restart <machine-name>
 ```
+
+#### Taking down the environment
+When you are done working on the environment you can either destroy or suspend it.
+
+If you want to destroy the whole environment *(not reversible)* do the following:
+```
+vagrant destroy
+```
+
+If you want to continue working, but want to suspend it to save computer resources do the following:
+```
+vagrant suspend 
+```
+
 
 #### Rebuild a machine from scratch
 If you run into an issue with a machine, or you just want to start from scratch you can rebuild individual machines by running the following:
