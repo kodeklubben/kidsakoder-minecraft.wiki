@@ -56,6 +56,9 @@ Here's roughly what Vagrant does in the background:
 * Installs Salt which configures the virtual machine
 
 After the machines are up, they should display a message informing what you can do.
+
+> **Note:** If this is a clean checkout of the project, you'll need to setup secret files. See **step 4**.
+
 ```
 ==> master: The Salt master and web server is up and running.
 ==> master: Use http://localhost:8080 for port 80.
@@ -90,10 +93,6 @@ Restart the Apache webserver.
 ```
 sudo service apache2 restart
 ```
-
-#### Step 5: Web server is up
-If the secrets are correctly setup in step 4, then the web server should be up and running on [http://localhost:8080](http://localhost:8080).
-
 
 
 ### Scenarios
