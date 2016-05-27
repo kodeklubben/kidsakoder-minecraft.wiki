@@ -73,7 +73,21 @@ Connect to the `master` machine by running the following:
 vagrant ssh master
 ```
 
-#### Step 4: Creating the secrets 
+#### Step 4: Creating the initial secrets 
+```
+# Go to project directory in the 
+cd /opt/kidsakoder-minecraft/
+```
+
+```
+# Run setup_app.py to create secrets for the first time
+python setup_app.py
+```
+
+```
+# Restart the Apache webserver
+sudo service apache2 restart
+```
 
 #### Step 5: Taking down the environment
 When you are done working on the environment you can either destroy or suspend it.
@@ -138,14 +152,6 @@ See the **[Vagrantfile](../blob/master/Vagrantfile)** for how and which other di
 
 ### Debugging Salt in Vagrant
 If you are running into issues with how the machines are configured with Salt, then enable the Salt debugging option in the **[Vagrantfile](../blob/master/Vagrantfile)**.
-
-
-
-### Other things
-
-```
-pip install -r requirements.txt
-```
 
 
 
