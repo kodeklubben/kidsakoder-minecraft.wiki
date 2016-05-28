@@ -8,8 +8,8 @@
 * **[Terraform](https://www.terraform.io/):** Cloud orchestration
 
 # Get started
-* Install the **[[required-tools]]** for this project.
-* Bring up the [[development]] environment.
+* Install the **[[required tools]]** for this project.
+* Bring up the **[[development-environment]]**.
 
 # How to deploy
 * Make sure you have setup all the **[[prerequisites]]**.
