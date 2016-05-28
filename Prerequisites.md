@@ -107,13 +107,12 @@ Place the private key, `kidsakoder`, in the `.ssh` directory in your home direct
 
 > **Windows:** In Windows this is usually in the user directory, i.e. `C:\Users\John\`
 
+
 #### Setting up your SSH configuration
 In order for SSH to know which key to use, it is recommended that you add it to your SSH configuration.
 
 ##### Linux/OS X
-Add an entry to a file called `config` in the `.ssh` directory with following.
-
-
+Create a file called `config` in your `.ssh` directory. If it is already there, add the following lines to the end.
 
 ```
 # The host uses the prefix defined in step 2 in the form of <prefix_name>-master.cloudapp.net
@@ -124,18 +123,11 @@ Host kidsakoder-master.cloudapp.net
 
 
 ##### Windows
-Add an entry to a file called `config` in the `.ssh` directory with following.
+Create a file called `config` in your `.ssh` directory. If it is already there, add the following lines to the end.
 
 ```
 # The host uses the prefix defined in step 2 in the form of <prefix_name>-master.cloudapp.net
 Host kidsakoder-master.cloudapp.net
   User kidsakoder
-  IdentityFile C:\Users\YourUsernameHere\.ssh\kidsakoder
-```
-
-If you are using **Cmder**, you should add the following lines to the `user-startup.cmd` file which should be located in the `config/` directory in your Cmder install directory.
-
-```
-@ "%GIT_INSTALL_ROOT%/cmd/start-ssh-agent.cmd"
-@ ssh-add %USERPROFILE%\.ssh\kidsakoder
+  IdentityFile "C:\Users\YourUsernameHere\.ssh\kidsakoder"
 ```
