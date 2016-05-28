@@ -2,7 +2,7 @@
 In order to develop on all parts of the project including the Flask app, Minecraft server setup, configuration management and deployment, we use virtual machines with Vagrant. See the [Vagrant Docs](https://www.vagrantup.com/docs/) for more documentation on Vagrant.
 
 ### Requirements
-Make sure you've installed all the required **[[tools]]** so you have Vagrant and VirtualBox installed.
+Make sure you've installed all the required **[[required-tools]]** so you have Vagrant and VirtualBox installed.
 
 ### Development environment
 The Vagrant environment is defined in [Vagrantfile](../blob/master/Vagrantfile).
