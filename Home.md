@@ -8,11 +8,9 @@
 * **[Terraform](https://www.terraform.io/):** Cloud orchestration
 
 # Get started
-* Install the **[[tools]]** for this project.
-
-# How to develop
-* See **[[development]]** for how to bring up the development environment.
+* Install the **[[required-tools]]** for this project.
+* Bring up the [[development]] environment.
 
 # How to deploy
 * Make sure you have setup all the **[[prerequisites]]**.
-* Then see **[[deployment]]**.
+* Deploy to Azure with **[[deployment]]**.
