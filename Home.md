@@ -9,7 +9,7 @@
 * **[Azure](https://azure.microsoft.com/en-us/):** Cloud platform
 
 # Get started
-* Clone this repository.
+* Clone the repository.
 * Install the **[[required tools]]** for this project.
 * Bring up the **[[development environment]]**.
 
