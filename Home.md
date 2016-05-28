@@ -14,5 +14,6 @@
 * Bring up the **[[development environment]]**.
 
 # How to deploy
-* Make sure you have installed the **[[required tools]]** and setup all the **[[prerequisites]]**.
+* Make sure you have installed the **[[required tools]]**.
+* Setup all the **[[prerequisites]]**.
 * Deploy to Azure with **[[deployment]]**.
