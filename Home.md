@@ -9,8 +9,9 @@
 
 # Get started
 * Install the **[[required tools]]** for this project.
-* Bring up the **[[development-environment]]**.
+* Bring up the **[[development environment]]**.
 
 # How to deploy
+* Install the **[[required tools]]** for this project.
 * Make sure you have setup all the **[[prerequisites]]**.
 * Deploy to Azure with **[[deployment]]**.
