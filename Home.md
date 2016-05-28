@@ -6,12 +6,13 @@
 * **[Salt](https://docs.saltstack.com/en/latest/):** Configuration management
 * **[Vagrant](https://www.vagrantup.com/):** Development environment
 * **[Terraform](https://www.terraform.io/):** Cloud orchestration
+* **[Azure](https://azure.microsoft.com/en-us/):** Cloud platform
 
 # Get started
+* Clone this repository.
 * Install the **[[required tools]]** for this project.
 * Bring up the **[[development environment]]**.
 
 # How to deploy
-* Install the **[[required tools]]** for this project.
-* Make sure you have setup all the **[[prerequisites]]**.
+* Make sure you have installed the **[[required tools]]** and setup all the **[[prerequisites]]**.
 * Deploy to Azure with **[[deployment]]**.
