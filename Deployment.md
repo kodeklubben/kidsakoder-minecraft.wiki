@@ -1,10 +1,4 @@
-## Infrastructure
-| Service        | Name                      | Supported |
-|----------------|---------------------------|-----------|
-| Cloud platform | [Microsoft Azure](https://azure.microsoft.com/en-us/)           | Yes       |
-| Cloud platform | [Amazon Web Services (AWS)](https://aws.amazon.com/) | Not yet   |
-
-### How to deploy infrastructure with Terraform
+# Deploying with Terraform
 Make sure you are in the **[/terraform/](../blob/master/terraform/)** directory when you are using Terraform to deploy.
 
 > **Note:** Terraform saves the state of the infrastructure in a `terraform.tfstate` file. This file is stored locally in the same directory where you run Terraform. Terraform only knows what is in this state file, so don't lose it. For future improvement, Terraform supports saving remote state in [remote state](https://www.terraform.io/docs/commands/remote-config.html)
