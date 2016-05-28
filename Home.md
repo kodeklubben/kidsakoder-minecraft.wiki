@@ -6,8 +6,6 @@
 * **[Salt](https://docs.saltstack.com/en/latest/):** Configuration management
 * **[Vagrant](https://www.vagrantup.com/):** Development environment
 * **[Terraform](https://www.terraform.io/):** Cloud orchestration
-* **[Ansible](http://docs.ansible.com/):** Configuration deployment
-
 
 # Get started
 * Install the **[[tools]]** for this project.
