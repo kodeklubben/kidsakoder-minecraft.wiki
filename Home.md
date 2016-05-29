@@ -15,5 +15,5 @@
 
 # How to deploy
 * Make sure you have installed the **[[required tools]]**.
-* Setup all the **[[prerequisites]]**.
+* Setup all the **[[deployment prerequisites]]**.
 * Deploy to Azure with **[[deployment]]**.
