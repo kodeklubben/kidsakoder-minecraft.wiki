@@ -1,5 +1,5 @@
 # Vagrant
-We use [Vagrant](https://www.vagrantup.com/) for a consistent development environment that allows us to work and test most parts of the project in local virtual machines.
+We use [Vagrant](https://www.vagrantup.com/) for setting up a consistent development environment that allows us to work and test most parts of the project in local virtual machines.
 In short, Vagrant simplifies the workflow of managing virtual machines by defining an environment in a configuration file called `Vagrantfile` and supplying a simple command line interface.  
 
 See the [Vagrant Docs](https://www.vagrantup.com/docs/) for more documentation on Vagrant.
