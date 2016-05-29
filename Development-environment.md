@@ -91,16 +91,11 @@ Run the `setup_app.py` Python file and say yes to the prompts:
 python setup_app.py
 ```
 
-Copy the `secret_config.py.template` to `secret_config.py`
-```
-cp flask_app/config/secret_config.py.template flask_app/config/secret_config.py
-```
-
-#### Restart the Apache web server
 Restart the Apache web server by running:
 ```
 sudo service apache2 restart
 ```
+
 
 ### Step 4: Verify that the Flask web app is up and running
 The Flask web app should now be up and running on [http://localhost:8080](http://localhost:8080).
