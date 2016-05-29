@@ -37,9 +37,6 @@ computercraft_version: 179
 
 # Determines how much memory Minecraft uses. See /pillar/minecraft/sizes/
 size: verysmall
-
-# OPTIONAL: Point to a Minecraft world zip in /srv/minecraft/worlds/
-minecraft_world: nameofminecraftworld.zip
 ```
 
 ## Working with Salt
