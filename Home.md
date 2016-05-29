@@ -1,8 +1,10 @@
 # Project information
 
 ## Stack
+* **[Python](https://www.python.org/):** Programming language
 * **[Flask](http://flask.pocoo.org/):** Web framework
-* **[Celery](http://www.celeryproject.org/):** Python task queue/scheduler
+* **[Celery](http://www.celeryproject.org/):** Python task scheduler
+* **[RabbitMQ](https://www.rabbitmq.com/):** AMQP message queue for Celery tasks
 * **[Salt](https://docs.saltstack.com/en/latest/):** Configuration management
 * **[Vagrant](https://www.vagrantup.com/):** Development environment
 * **[Terraform](https://www.terraform.io/):** Cloud orchestration
