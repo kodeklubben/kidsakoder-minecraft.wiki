@@ -109,9 +109,9 @@ You can login to the site using the following credentials:
 > **Note:** Running a Minecraft server in a local virtual machine is bad for performance, however it works for testing and verifying mods.
 
 If you want to test out the Minecraft Forge server with the ComputerCraft mod, you can bring it up the `mc` machine by running the following:
-<pre>
-vagrant up <b>mc</b>
-</pre>
+```
+vagrant up mc
+```
 
 Just like with the `master` machine, when Vagrant is done it should display a message like so:
 ```
