@@ -1,32 +1,39 @@
 # Azure 
 In order to deploy this project, you need to have an active Microsoft Azure account and subscription. 
 
-You can get a 30-day free trial if you sign up [here](https://azure.microsoft.com/en-us/pricing/free-trial/).
+### Step 1: Sign up for a free trial (optional)
+Azure provides a 30-day free trial for new customers. Sign up for the trial [here](https://azure.microsoft.com/en-us/pricing/free-trial/).
 
-## Setup credentials and certificates
-> **WARNING:** The Azure publish settings file and certificates are sensitive files. Please make sure you store these safely, as they contain credentials to administer your Azure subscription and services. If either certificates are compromised, you'll need to revoke the management certificate in the [Azure management portal](https://manage.windowsazure.com).
 
+# Terraform
 ### Step 1: Download the Azure publish settings file
-In order to use Terraform with Azure, Terraform needs a credential file called **publish settings** file from Azure which can be found [here](https://manage.windowsazure.com/publishsettings).
+In order to manage resources in Azure, Terraform needs a credential file called **publish settings** file from Azure.
 
-Rename the file to `secret.publishsettings` and place it in the **[/terraform/](../blob/master/terraform/)** directory.
+* Download it from [https://manage.windowsazure.com/publishsettings](https://manage.windowsazure.com/publishsettings).
+* Rename the file to `secret.publishsettings` and place in the **[/terraform/](../blob/master/terraform/)** directory in the repository.
+
+> **WARNING:** The Azure publish settings file is a sensitive file. Please make sure you store these safely, as they contain credentials to administer your Azure subscription and services.
+
 
 ### Step 2: Choose a prefix for your Azure environment
-Azure requires unique names for their services so we'll do this by adding a prefix to the infrastructure we'll create with Terraform.
+Azure requires unique names for some of the services. To make sure we have somewhat unique names, we add a prefix to the services we create with Terraform.
 
-We define the prefix in the main variables file in Terraform, **[/terraform/variables.tf](../blob/master/terraform/variables.tf)**. This string will be added as a prefix to the storage service and the master server. 
+> **Note:** The default value is `kidsakoder`, if 
+* Change the value of the `prefix_name` in **[/terraform/variables.tf](../blob/master/terraform/variables.tf)**. 
+* The default value is `kidsakoder`, if you're deploying as someone else, then change it.
 
-> **Note:** The default value is `kidsakoder`, if you're deploying as someone else, then you'll need to change it.
 
-
-### Step 3: Create Azure certificates for Salt Cloud
-
-In order for Salt to create machines in Azure, two are certificates are needed:
+# Salt Cloud
+### Step 1: Create Azure certificates for Salt Cloud
+In order for Salt Cloud to authenticate with Azure to manage virtual machines, it needs a couple of certificates.
 
 * `.cer` file, which is uploaded to Azure via the "Upload a Management Certificate" action of the "Management Certificates" tab within the "Settings" section of the old [Azure management portal](https://manage.windowsazure.com).
 
-* `.pem` file called `azure.pem` which should be placed in **[/saltstack/salt/cloud/files/](../../blob/master/saltstack/salt/cloud/files/)**.
+* `.pem` file called `azure.pem` which should be placed in **[/saltstack/salt/cloud/files/](../../blob/master/saltstack/salt/cloud/files/)**. 
 The `.pem` file will be distributed to the Salt Master so it can create and destroy VMs.
+
+> **WARNING:** Please make sure you store these safely, as they contain credentials to administer your Azure subscription and services. If either certificates are compromised, you'll need to revoke the management certificate in the [Azure management portal](https://manage.windowsazure.com).
+
 
 #### How to generate certificates
 > **Windows:** In order to run the commands below, you may need to use [Git Shell](https://desktop.github.com/), [Git for Windows](https://git-for-windows.github.io/), [Cmder](http://cmder.net), or one of the virtual machines created by Vagrant.
