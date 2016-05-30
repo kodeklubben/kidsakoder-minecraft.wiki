@@ -6,7 +6,7 @@ VirtualBox is required for using Vagrant. Install VirtualBox from the link below
 
 
 # Vagrant
-Install Vagrant from the links below:
+Install Vagrant from the link below:
 * [Vagrant](https://www.vagrantup.com/downloads.html)
 
 You can verify that Vagrant is installed by running the following in your terminal:
