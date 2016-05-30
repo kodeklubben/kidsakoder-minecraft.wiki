@@ -24,7 +24,7 @@
 
 
 # How does Salt work?
-* See **[[Salt]** for more information on Salt.
+* See **[[Salt]]** for more information on Salt.
 
 
 # Updating Minecraft
