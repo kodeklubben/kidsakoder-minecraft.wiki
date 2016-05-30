@@ -8,14 +8,15 @@ See the [Salt Docs](https://docs.saltstack.com/en/latest/) for more information.
 We are using Salt version **2015.8.10**.
 
 ### Files layout
-```
-saltstack/
-├── etc
-├── pillar
-├── reactor
-├── salt
-└── vagrant
-```
+<pre>
+<b>saltstack/</b>
+├── <b>etc/</b>
+├── <b>pillar/</b>
+├── <b>reactor/</b>
+├── <b>salt/</b>
+└── <b>vagrant/</b>
+</pre>
+
 
 ### The Top file
 See the [Salt Top file docs](https://docs.saltstack.com/en/latest/ref/states/top.html) for more information.
