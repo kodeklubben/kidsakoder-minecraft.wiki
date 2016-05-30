@@ -66,11 +66,11 @@ After the machine is up, Vagrant should display a message like below and you sho
 ==> master: Use http://localhost:5000 for port 5000.
 ```
 
-If this is the first time you're using this project, you'll need to create a couple of secret files for the Flask web app in the next step.
+If this is the first time you're using this project, you'll need to create a couple of secrets files for the Flask web app in the next step.
 
 
-### Step 3: Setup secrets file for Flask web app (optional)
-For the Flask web app to work, we'll need to setup a few secret files first.
+### Step 3: Setup secrets files for Flask web app (optional)
+For the Flask web app to work, we'll need to setup a few secrets files first.
 
 #### Connect to the Vagrant machine via SSH
 First we need to connect to the `master` machine via SSH to get access to the shell.
