@@ -5,7 +5,7 @@ In short, Vagrant simplifies the workflow of managing virtual machines by defini
 See the [Vagrant Docs](https://www.vagrantup.com/docs/) for more documentation on Vagrant.
 
 ## How is the development environment set up?
-The development environment is defined in the defined in the **[Vagrantfile](../blob/master/Vagrantfile)**.
+The development environment is defined in the **[Vagrantfile](../blob/master/Vagrantfile)**.
 It defines 2 different virtual machines (listed below) that represents the deployment environment.
 The virtual machines are configured with Salt, a configuration management tool, based on its states and pillars in **[saltstack/](../blob/master/saltstack/)**.
 
