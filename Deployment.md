@@ -1,35 +1,58 @@
 # Deploying with Terraform
-Make sure you are in the **[/terraform/](../blob/master/terraform/)** directory when you are using Terraform to deploy.
+We use [Terraform](https://www.terraform.io/) to create the cloud infrastructure on Microsoft Azure and then deploy the master server.
+Terraform is a tool for building, and launching infrastructure from code on multiple different cloud platforms.  
+Just like with Vagrant in the development environment, Terraform allows us to quickly build and tear down a consistent cloud infrastructure based on configuration files.
 
-> **Note:** Terraform saves the state of the infrastructure in a `terraform.tfstate` file. This file is stored locally in the same directory where you run Terraform. Terraform only knows what is in this state file, so don't lose it. For future improvement, Terraform supports saving remote state in [remote state](https://www.terraform.io/docs/commands/remote-config.html)
+See the [Terraform Docs](https://www.terraform.io/docs/index.html) for more information on Terraform.
 
-#### Getting the Terraform modules
-If this is a clean checkout of this project, we'll need to tell Terraform which modules are available. This can be done by running the following:
+## How is the Terraform infrastructure set up?
 
+See image.
+
+
+## Getting started with Terraform
+
+### Step 1: Getting the Terraform modules
+> **Note:** Make sure you are in the **[terraform/](../blob/master/terraform/)** directory when you are using Terraform to deploy.
+
+
+If this is a clean checkout of this project, we'll need to tell Terraform to fetch the modules used in this project. 
+
+This can be done by running the following:
 ```
 terraform get
 ```
 
-#### Planning a Terraform run
-Before applying any changes or creating resources, it is smart to plan ahead to see what Terraform will do by running the command below.
+This should result in something like:
+```
 
-This will display a plan of what Terraform will do.
+```
 
+
+### Step 2: Planning a Terraform run
+Before doing anything in Terraform, it is always useful to plan ahead to see what Terraform actually will do.
+Terraform will check the current state and see what needs to be done (such as creating, modifying or destroying resources) to get to the desired state.
+
+To see what Terraform has planned to do, run the following:
 ```
 terraform plan
 ```
 
+If this is the first time you're doing this in a clean environment, it should list out a list of the resources Terraform will create.
 
-#### Applying a Terraform plan to create the infrastructure
-In order to apply the plan, we just need to run the following:
 
+### Step 3: Applying a Terraform plan
+> **Note:** Terraform saves the state of the infrastructure in a `terraform.tfstate` file. This file is stored locally in the same directory where you run Terraform. Terraform only knows what is in this state file, so don't lose it. For future improvement, Terraform supports saving remote state in [remote state](https://www.terraform.io/docs/commands/remote-config.html)
+
+In order to apply the plan which we just reviewed in [step 2](#step-2-planning-a-terraform-run), we just need to run the following:
 ```
 terraform apply
 ```
 
+Terraform will then 
 
-#### **TODO:** Add steps with Ansible
 
+## Working with Terraform
 
 #### Changing the infrastructure
 ```
