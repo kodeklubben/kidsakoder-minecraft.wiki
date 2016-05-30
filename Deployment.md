@@ -6,7 +6,30 @@ Just like with Vagrant in the development environment, Terraform allows us to qu
 See the [Terraform Docs](https://www.terraform.io/docs/index.html) for more information on Terraform.
 
 ## How is the Terraform infrastructure set up?
+The Terraform infrastructure is defined in the **[terraform/](../blob/master/terraform/)** directory.
 
+The main configuration file that ties everything together is **[main.tf](../blob/master/terraform/main.tf)**.
+
+### Terraform directory layout
+<pre>
+<b>terraform/</b>
+├── main.tf
+├── <b>master/</b>
+│   ├── bootstrap.sh
+│   ├── master.tf
+│   ├── outputs.tf
+│   └── variables.tf
+├── <b>site/</b>
+│   ├── network.tf
+│   ├── outputs.tf
+│   ├── storage.tf
+│   └── variables.tf
+└── variables.tf
+</pre>
+
+The two directories `site` and `master` are Terraform modules:
+* The **[`site`](../blob/master/terraform/site/)** module defines the infrastructure (network, storage and security groups)
+* The **[`master`](../blob/master/terraform/master/)** module defines the `master` server
 
 
 ### Terraform infrastructure graph
@@ -21,7 +44,6 @@ Terraform has a handy function for generating dependency graphs for the infrastr
 
 ### Step 1: Getting the Terraform modules
 > **Note:** Make sure you are in the **[terraform/](../blob/master/terraform/)** directory when you are using Terraform to deploy.
-
 
 If this is a clean checkout of this project, we'll need to tell Terraform to fetch the modules used in this project. 
 
@@ -46,8 +68,9 @@ To see what Terraform has planned to do, run the following:
 terraform plan
 ```
 
-If this is the first time, it should list out a list of the resources Terraform will create.
+If this is the first time, it should list out a list of the resources Terraform will create. 
 
+Here's a small example snippet of what you should see:
 <pre>
 ...
 <b>+ module.site.azure_security_group.private</b>
@@ -67,48 +90,56 @@ If this is the first time, it should list out a list of the resources Terraform 
 ### Step 3: Applying a Terraform plan
 > **Note:** Terraform saves the state of the infrastructure in a `terraform.tfstate` file. This file is stored locally in the same directory where you run Terraform. Terraform only knows what is in this state file, so don't lose it. For future improvement, Terraform supports saving remote state in [remote state](https://www.terraform.io/docs/commands/remote-config.html)
 
+> **Note:** Please note that applying a Terraform plan can take some time, especially when provisioning virtual machines.
+
 In order to apply the plan which we just reviewed in [step 2](#step-2-planning-a-terraform-run), we just need to run the following:
 ```
 terraform apply
 ```
 
-Terraform will then 
+Terraform will then try to apply the plan and list out the results.
 
 
 ## Working with Terraform
 
-#### Changing the infrastructure
-```
-# See how the changes will impact the infrastructure
-terraform plan
+### Updating the infrastructure
+If you wish to apply some changes to the infrastructure, you should make sure to plan first to see what Terraform will do.
 
-# Apply any changes
+```
+terraform plan
+```
+```
 terraform apply
 ```
 
-##### Redeploying a resource in a module
-If one needs to redeploy a resource (such as a VM), one can use the `taint` command in Terraform.
-If a resource has been tainted, Terraform will try to destroy and recreate it the next time you run `apply`.
-Again, before applying any changes, it is smart to see what Terraform is planning to do by running `play` first.
-Should you taint the wrong resource, you can easily revert it by using the `untaint` command.
 
-###### Taint command format
-```
-# In order to redeploy a resource, you can taint it.
-terraform taint -module=<module-name> <resource_type>.<resource_name>
+### Redeploying a resource
+If you wish to redeploy a resource or recreate it, you can use Terraforms `taint` command.
 
-# In case a resource has been tainted by accident, you can just untaint it.
-terraform untaint -module=<module-name> <resource_type>.<resource_name>
-```
+When you taint a resource, Terraform will destroy and recreate it the next time you run `apply`.
 
-###### Example scenario: redeploying the Salt master using taint
+For example, if we wish to redeploy the `master` server, we first need to taint the resource:
 ```
-# Here we taint the Salt master which is an Azure instance in the master module.
 terraform taint -module=master azure_instance.master
+```
 
-# See how the changes will impact the infrastructure
+Then we can run `plan` to verify that we tainted the right resource:
+```
 terraform plan
+```
 
-# Apply the changes to the infrastructure
+> **Note:** If you taint the wrong resource, you can use `terraform untaint -module=master azure_instance.master`
+
+Finally we can `apply` to apply the change:
+```
 terraform apply
+```
+
+
+### Destroying the environment
+> **WARNING**: Destroying an environment is **NOT** reversible!
+
+If you wish to destroy the whole environment you can do so by running the following:
+```
+terraform destroy
 ```
