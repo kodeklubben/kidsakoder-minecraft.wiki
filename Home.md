@@ -10,15 +10,26 @@
 * **[Terraform](https://www.terraform.io/):** Cloud orchestration
 * **[Azure](https://azure.microsoft.com/en-us/):** Cloud platform
 
+
 # Get started
 * Clone the repository.
 * Install the **[[required tools]]** for this project.
 * Bring up the **[[development environment]]**.
 
+
 # How to deploy
 * Make sure you have installed the **[[required tools]]**.
 * Setup all the **[[deployment prerequisites]]**.
 * Deploy to Azure with **[[deployment]]**.
+
+
+# How does Salt work?
+* See **[[Salt]** for more information on Salt.
+
+
+# Updating Minecraft
+* See **[[updating minecraft version]]**
+
 
 # Testing
 * See **[[testing]]** for details.
