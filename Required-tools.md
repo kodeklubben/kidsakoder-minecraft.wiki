@@ -6,7 +6,7 @@ VirtualBox is required for using Vagrant. Install VirtualBox from the link below
 
 
 # Vagrant
-Install Vagrant from the link below:
+Install Vagrant from the link below and make sure that Vagrant has been added to your path.
 * [Vagrant](https://www.vagrantup.com/downloads.html)
 
 You can verify that Vagrant is installed by running the following in your terminal:
@@ -17,7 +17,6 @@ vagrant --version
 
 # Terraform
 Install Terraform from the link below and make sure that Terraform has been added to your path.
-
 * [Terraform](https://www.terraform.io/intro/getting-started/install.html) 
 
 You can verify that Terraform is installed and added to your path by running the following in your terminal.
