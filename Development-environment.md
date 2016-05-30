@@ -108,7 +108,7 @@ You can login to the site using the following credentials:
 ### Step 5: Bring up the Minecraft Forge server (optional)
 > **Note:** Running a Minecraft server in a local virtual machine is bad for performance, however it works for testing and verifying mods.
 
-If you want to test out the Minecraft Forge server with the ComputerCraft mod, you can bring it up the `mc` machine by running the following:
+If you want to test out the Minecraft Forge server with the ComputerCraft mod, you can bring up the `mc` machine by running the following:
 ```
 vagrant up mc
 ```
@@ -172,7 +172,7 @@ vagrant up <b>machinename</b>
 
 
 ### Applying changes to machine after editing Salt files
-> **Note:** It is recommended that you test your changes before committing them in a new and clean Vagrant machine (see [rebuilding a machine](#rebuilding-a-machine). This ensures that the changes are consistent and will work everyone else as well.
+> **Note:** It is recommended that you test your changes before committing them in a new and clean Vagrant machine (see [rebuilding a machine](#rebuilding-a-machine). This ensures that the changes are consistent and will work for everyone else as well.
 
 If you've made any changes in the Salt files such as states or pillars and want to apply these changes to your Vagrant machine you can do the following:
 <pre>
