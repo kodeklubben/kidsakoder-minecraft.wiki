@@ -28,7 +28,7 @@
 
 
 # Updating Minecraft
-* See **[[updating minecraft version]]**
+* See **[[updating minecraft versions]]**
 
 
 # Testing
