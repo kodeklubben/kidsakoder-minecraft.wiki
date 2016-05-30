@@ -7,9 +7,14 @@ See the [Terraform Docs](https://www.terraform.io/docs/index.html) for more info
 
 ## How is the Terraform infrastructure set up?
 
-See image.
+
+
+### Terraform infrastructure graph
+Terraform has a handy function for generating dependency graphs for the infrastructure that is defined in the configuration files. 
 
 [![Graph for Azure infrastructure from Terraform](images/terraform_azure_graph.png)](images/terraform_azure_graph.png)
+
+> **Note:** See [Terraform Graph](https://www.terraform.io/docs/commands/graph.html) for more information on how the graph is generated.
 
 
 ## Getting started with Terraform
@@ -25,9 +30,10 @@ This can be done by running the following:
 terraform get
 ```
 
-This should result in something like:
+This should result in something like the snippet below. The paths depend on the location of the project.
 ```
-
+Get: file://C:/dev/kidsakoder-minecraft/terraform/site
+Get: file://C:/dev/kidsakoder-minecraft/terraform/master
 ```
 
 
@@ -40,7 +46,22 @@ To see what Terraform has planned to do, run the following:
 terraform plan
 ```
 
-If this is the first time you're doing this in a clean environment, it should list out a list of the resources Terraform will create.
+If this is the first time, it should list out a list of the resources Terraform will create.
+
+<pre>
+...
+<b>+ module.site.azure_security_group.private</b>
+    label:    "" => "<computed>"
+    location: "" => "North Europe"
+    name:     "" => "private"
+
+<b>+ module.site.azure_security_group.public</b>
+    label:    "" => "<computed>"
+    location: "" => "North Europe"
+    name:     "" => "public"
+...
+<b>Plan:</b> 10 to add, 0 to change, 0 to destroy.
+</pre>
 
 
 ### Step 3: Applying a Terraform plan
