@@ -9,7 +9,7 @@ See the [Terraform Docs](https://www.terraform.io/docs/index.html) for more info
 
 See image.
 
-![](images/terraform_azure_graph.png)
+[![Graph for Azure infrastructure from Terraform](images/terraform_azure_graph.png)](images/terraform_azure_graph.png)
 
 
 ## Getting started with Terraform
