@@ -1,11 +1,11 @@
 # What is Salt?
-[Salt](http://saltstack.com/community/) is a Python-based open source configuration management software and remote execution engine. See the [Using Salt](https://docs.saltstack.com/en/latest/topics/using_salt.html) for a quick intro on how Salt works.
+[Salt](http://saltstack.com/community/) is a Python-based open source configuration management software tool, and a remote execution engine. See the [Using Salt](https://docs.saltstack.com/en/latest/topics/using_salt.html) for a quick intro on how Salt works.
 
 ## Salt terminology
 See the [Glossary page](https://docs.saltstack.com/en/latest/glossary.html) for an explanation of the terminology used in Salt.
 
 
-## How is Salt setup?
+## How is Salt set up?
 We are using Salt version **2015.8.10**.
 
 ### Files layout
@@ -24,7 +24,7 @@ This is defined in **[saltstack/etc/master.conf](../blob/master/saltstack/etc/ma
 
 
 ### Salt Top files
-To determine which minions receive which state and pillar data, Salt uses something called Top files (`.sls`).
+To determine which minions receive which state and pillar data, Salt uses "Top files" (`.sls`).
 See the [Salt Top file docs](https://docs.saltstack.com/en/latest/ref/states/top.html) for more information on how we target different minions.
 
 The Top files for this project:
@@ -33,10 +33,10 @@ The Top files for this project:
 
 
 ### Salt Grains
-Salt Grains store information about the underlying system such as OS version and etc. 
-If you take a look at the Top files, from the section above above, we use grains to target some of the minions.
+Salt Grains store information about the underlying system such as OS version. 
+If you take a look at the Top files from the section above above we use grains to target some of the minions.
 
-We use grains to define the versions of Minecraft packages to use as seen in the grain example below.
+We use grains to define the which version of the Minecraft packages to use, as seen in the grain example below.
 
 #### Grain example for a Minecraft minion
 <pre>
@@ -67,29 +67,29 @@ salt '*' test.ping
 
 Check status of a single minion:
 ```
-salt minion01 test.ping  
+salt <minion-name> test.ping  
 ```
 
 
 ## Applying state changes to minions
 First do a dry run to see what state changes will be applied:
 ```
-salt minion01 state.apply test=True
+salt <minion-name> state.apply test=True
 ```
 
 Actually apply the state changes to the minion:
 ```
-salt minion01 state.apply
+salt <minion-name> state.apply
 ```
 
 
 ## Getting pillar and grain information
-You can read out the pillar and grain data for minion by running the following:
+You can read out the pillar and grain data for a minion by running the following:
 ```
-salt minion01 pillar.items
+salt <minion-name> pillar.items
 ```
 ```
-salt minion01 grains.items
+salt <minion-name> grains.items
 ```
 
 
@@ -97,7 +97,7 @@ salt minion01 grains.items
 Salt Cloud is the part of Salt that enables it to manage virtual machines on a variety of cloud platforms.
 This interface is tightly integrated with Salt, and new virtual machines are automatically connected to your Salt master after creation.
 
-We use Salt Cloud in the project to integrate with the Azure infrastructure so we can dynamically create Minecraft instances. See [Getting Started With Azure](https://docs.saltstack.com/en/latest/topics/cloud/azure.html) for more information on how Salt Cloud integrates with Azure.
+We use Salt Cloud in the project to integrate with the Azure infrastructure, so that we may dynamically create Minecraft instances. See [Getting Started With Azure](https://docs.saltstack.com/en/latest/topics/cloud/azure.html) for more information on how Salt Cloud integrates with Azure.
 
 In order for Salt Cloud to know which cloud platform and which type of virtual machine to create, it uses Salt Cloud `providers` and `profiles` configuration files.
 
@@ -117,9 +117,9 @@ my-azure-config:
 
 
 ## Salt Cloud profiles
-Salt Cloud profiles are a sort of extensions of the provider configurations and define any features for the minions that Salt Cloud creates.
+Salt Cloud profiles are extensions of the provider configurations. The profiles define features, such as size, of the minions created by Salt.
 
-Here's a simple example profile for Azure:
+A simple example profile for Azure:
 <pre>
 azure-ubuntu:
   provider: my-azure-config
@@ -168,7 +168,7 @@ salt-run state.event pretty=True
 ```
 
 ## Salt documentation
-Salt has some pretty good documentation for debugging Salt that is worth checking out: 
+For debugging Salt, please refer to the official Salt documentation:
 
 * [Troubleshooting Salt](https://docs.saltstack.com/en/latest/topics/troubleshooting/)
 * [Troubleshooting Salt Cloud](https://docs.saltstack.com/en/latest/topics/cloud/troubleshooting.html)
